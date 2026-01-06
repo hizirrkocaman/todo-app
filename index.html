@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Todo App</title>
+  </head>
+  <body>
+    <main class="wrapper">
+      <div class="card">
+        <h1>Todo App</h1>
+        <div class="filters">
+          <button
+            type="button"
+            class="js-filter"
+            data-filter="all"
+            data-label="All"
+          >
+            All
+          </button>
+          <button
+            type="button"
+            class="js-filter"
+            data-filter="active"
+            data-label="Active"
+          >
+            Active
+          </button>
+          <button
+            type="button"
+            class="js-filter"
+            data-filter="completed"
+            data-label="Completed"
+          >
+            Completed
+          </button>
+        </div>
+        <div class="top">
+          <input
+            class="js-name"
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Add a todo"
+          />
+          <input class="js-date" type="date" name="date" id="date" />
+          <button type="button" class="js-add-button">Add</button>
+        </div>
+        <ul class="js-todo-list"></ul>
+        <p class="empty js-empty" hidden>No todos yet. Add one!</p>
+      </div>
+    </main>
+    <script src="index.js" defer></script>
+  </body>
+</html>
