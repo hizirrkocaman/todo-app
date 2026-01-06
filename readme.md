@@ -5,8 +5,7 @@ This project focuses on **state-driven UI**, **CRUD operations**, and **user int
 
 ## Demo
 
-- Live Demo: _(add your GitHub Pages link here)_
-- Screenshot: _(optional)_
+- Live Demo: https://hizirrkocaman.github.io/todo-app/
 
 ## Features
 
